@@ -1,25 +1,21 @@
 <!-- Header -->
 <div align="center">
-  <h1>Hi there, I'm Muhammad Fajrian Sidiq 👋</h1>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Muhammad%20Fajrian%20Sidiq&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20UI%2FUX%20Designer%20%E2%80%A2%20Data%20Visualization&descAlignY=60&descSize=15&animation=fadeIn" alt="Muhammad Fajrian Sidiq Header Banner" />
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA3F7&center=true&vCenter=true&width=520&lines=Web+Developer;UI%2FUX+Designer;Data+Visualization+Enthusiast;Information+Systems+Graduate" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=0EA5E9&center=true&vCenter=true&width=600&lines=%3E_Building+clean%2C+scalable+web+applications;%3E_Crafting+intuitive+UI%2FUX+experiences+in+Figma;%3E_Turning+complex+data+into+clear+visualizations;%3E_Information+Systems+Graduate+%E2%80%94+ITK" alt="Typing SVG" />
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/muhammad-fajrian-sidiq" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://fajriansidiq.my.id" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:fajriansidiq@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
+    <a href="https://fajriansidiq.my.id" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-fajriansidiq.my.id-0F172A?style=flat-square&logo=vercel&logoColor=06B6D4&labelColor=0F172A" alt="Portfolio" /></a>
+    <a href="https://linkedin.com/in/muhammad-fajrian-sidiq" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn" /></a>
+    <a href="mailto:fajriansidiq@gmail.com"><img src="https://img.shields.io/badge/Email-fajriansidiq%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0F172A" alt="Gmail" /></a>
   </p>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=fajriansidiq22&label=Profile%20Views&color=2EA3F7&style=flat" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/Status-Open%20to%20Work-10B981?style=flat-square&labelColor=0F172A" alt="Open to Work" />
+    <img src="https://img.shields.io/badge/Based%20in-Balikpapan%2C%20ID-0EA5E9?style=flat-square&labelColor=0F172A" alt="Location" />
+    <img src="https://komarev.com/ghpvc/?username=fajriansidiq22&label=Views&color=6366F1&style=flat-square" alt="Profile Views" />
   </p>
 </div>
 
@@ -36,11 +32,6 @@ interest: Web Development, UI/UX Design, Data Visualization
 currently_learning: Modern Full-Stack Development & AI Literacy
 open_to: Web Developer / UI/UX Designer / Business Analyst opportunities
 ```
-
-- 🎓 Lulusan S1 **Sistem Informasi**, Institut Teknologi Kalimantan (ITK) dengan IPK 3.66/4.00.
-- 📊 Berpengalaman membangun **Dashboard Visualisasi Portofolio CPL-CPMK** untuk akreditasi prodi menggunakan metode *Design Thinking*.
-- 🏛️ Pernah menjalani Kerja Praktik di **Disnakertrans Kab. Penajam Paser Utara** (perbaikan website **SIAP GERAK** & *redesign* UI/UX website instansi menggunakan Figma).
-- 🤝 Berpengalaman dalam kolaborasi tim, administrasi, dan manajemen proyek melalui kepanitiaan **INSPACE**.
 
 ---
 
