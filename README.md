@@ -80,18 +80,3 @@ open_to: Web Developer / UI/UX Designer / Business Analyst opportunities
   <img src="https://img.shields.io/badge/ArchiMate-1E3A8A?style=for-the-badge&logoColor=white" alt="ArchiMate" />
   <img src="https://img.shields.io/badge/Bizagi_Modeler-00838F?style=for-the-badge&logoColor=white" alt="Bizagi Modeler" />
 </p>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fajriansidiq22&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fajriansidiq22&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</div>
-
----
-
-<p align="center">
-  <i>⭐️ Open to Web Developer, UI/UX Designer & Business Analyst opportunities — let's connect!</i>
-</p>
